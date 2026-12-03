@@ -1,0 +1,12 @@
+project_id = "lqzbjhbyviympvkuxdxg"
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[remotes.production]
+project_id = "lqzbjhbyviympvkuxdxg"
+
+[remotes.production.db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]

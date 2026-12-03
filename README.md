@@ -6,7 +6,9 @@ The browser site reads its catalog from Supabase when `static/js/config.js` is c
 
 ## Create the database
 
-In Supabase, create a project, open **SQL Editor**, and run `supabase/schema.sql`, followed by `supabase/seed.sql`. The schema creates catalog tables and an applications table with row-level security: catalog data is public to read, and users can create and read only their own applications. The seed contains resort/hotel data and only the current 2026/27 skipass tariffs available in the source data.
+The GitHub deployment integration is prepared in `supabase/config.toml`: set its working directory to `.` and production branch to `main`. It applies `supabase/migrations/` and seeds with `supabase/seed.sql`. The schema creates catalog tables and an applications table with row-level security: catalog data is public to read, and users can create and read only their own applications. Seed inserts use conflict updates and can be repeated safely.
+
+If you are not enabling GitHub deployment, run `supabase/schema.sql` and then `supabase/seed.sql` in the Supabase SQL Editor.
 
 ## Enable sign-in
 
