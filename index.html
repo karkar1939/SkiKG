@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3fbfd">
+    <meta name="description" content="Compare ski bases, published lift prices, and nearby stays across Kyrgyzstan.">
+    <title>SkiKG — ski bases of Kyrgyzstan</title>
+    <link rel="icon" href="static/img/skikg-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="static/css/app.css">
+    <script src="static/js/config.js"></script>
+    <script type="module" src="static/js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#/" aria-label="SkiKG home">
+        <img src="static/img/skikg-mark.svg" width="44" height="44" alt="">
+        <span>SkiKG</span>
+      </a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#/resorts" data-nav="resorts" data-i18n="nav_resorts">Ski bases</a>
+        <a href="#/skipass" data-nav="skipass" data-i18n="nav_skipass">Skipasses</a>
+        <a href="#/hotels" data-nav="hotels" data-i18n="nav_hotels">Hotels</a>
+      </nav>
+      <div class="header-actions">
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="ky">KY</button>
+          <button type="button" data-lang="ru">RU</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+        <a class="header-login" href="#/login" data-i18n="login">Log in</a>
+        <a class="button button-small" href="#/register" data-i18n="register">Register</a>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu>
+        <span data-i18n="menu">Menu</span>
+      </button>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#/resorts" data-i18n="nav_resorts">Ski bases</a>
+        <a href="#/skipass" data-i18n="nav_skipass">Skipasses</a>
+        <a href="#/hotels" data-i18n="nav_hotels">Hotels</a>
+        <a href="#/login" data-i18n="login">Log in</a>
+        <a href="#/register" data-i18n="register">Register</a>
+      </nav>
+    </header>
+    <div class="ski-slope" aria-hidden="true">
+      <svg viewBox="0 0 260 900" preserveAspectRatio="none">
+        <path class="snowbank snowbank-back" d="M330-20H170C182 104 274 126 278 220S121 328 124 423s151 122 146 218-157 131-154 265h214Z"/>
+        <path class="snowbank snowbank-front" d="M300-20H231C242 100 302 132 296 220s-83 117-78 211 82 126 78 214-88 130-82 260h86Z"/>
+        <path class="snowbank snowbank-glint" d="M322-20h-36c8 97 42 127 33 214s-47 121-42 213 52 124 47 212-54 133-48 266h46Z"/>
+      </svg>
+    </div>
+    <main id="app" tabindex="-1" aria-live="polite"></main>
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="#/">
+        <img src="static/img/skikg-mark.svg" width="36" height="36" alt="">
+        <span>SkiKG</span>
+      </a>
+      <p data-i18n="footer">Skipass is lift access only. Lodging is booked separately.</p>
+      <a href="#/resorts" data-i18n="nav_resorts">Ski bases</a>
+    </footer>
+  </body>
+</html>

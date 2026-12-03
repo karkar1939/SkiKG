@@ -1,0 +1,439 @@
+{
+  "source": "SkiKG seeded catalog. Resort, tariff, hotel, and room prices retain their published season notes.",
+  "resorts": [
+    {
+      "id": 9,
+      "slug": "politekh",
+      "name_en": "Politekh",
+      "name_ru": "Политех",
+      "name_ky": "Политех",
+      "region_en": "Chuy",
+      "km_from_bishkek": 22,
+      "elevation_m": 2202,
+      "lifts": 3,
+      "about_en": "Closest inexpensive base to Bishkek. Last listed 800 weekday / 1000 weekend (2023/24).",
+      "about_ru": "Ближайшая недорогая база к Бишкеку. 800 / 1000 сом (2023/24).",
+      "about_ky": "Бишкекке эң жакын арзан база. 800 / 1000 сом (2023/24).",
+      "tariffs": [],
+      "hotels": []
+    },
+    {
+      "id": 3,
+      "slug": "chunkurchak",
+      "name_en": "Chunkurchak",
+      "name_ru": "Чункурчак",
+      "name_ky": "Чүңкүрчак",
+      "region_en": "Chuy",
+      "km_from_bishkek": 30,
+      "elevation_m": 2440,
+      "lifts": 6,
+      "about_en": "Five chairlifts plus a children’s carpet, about 30 km from Bishkek. Official site had not posted 2026/27 prices as of December 2026; figures below are 2024/25 (chunkurchak.kg).",
+      "about_ru": "Пять кресельных подъёмников и детский траволатор, около 30 км от Бишкека. Тариф 2026/27 на сайте не опубликован; ниже 2024/25.",
+      "about_ky": "Беш креслолуу көтөргүч жана балдар лентасы. 2026/27 баасы сайтта жок; төмөндө 2024/25.",
+      "tariffs": [],
+      "hotels": [
+        {
+          "id": 6,
+          "resort_id": 3,
+          "name": "Chie-Too Grand Hotel",
+          "kind": "partner",
+          "address": "Chunkurchak village 1/B",
+          "phone": "+996 500 304 095",
+          "rooms": [
+            {
+              "name": "Double",
+              "capacity": 2,
+              "price_kgs": 8000,
+              "stock": 8,
+              "season_note": "nearby, 25 rooms on site"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "resort_id": 3,
+          "name": "Muras Eko Resort",
+          "kind": "partner",
+          "address": "Chunkurchak village 2a/1",
+          "phone": "+996 505 776 699",
+          "rooms": [
+            {
+              "name": "Cottage",
+              "capacity": 4,
+              "price_kgs": 9000,
+              "stock": 5,
+              "season_note": "nearby eco resort"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "resort_id": 3,
+          "name": "Sky View",
+          "kind": "partner",
+          "address": "Chunkurchak village 2B/1",
+          "phone": "+996 500 051 289",
+          "rooms": [
+            {
+              "name": "House",
+              "capacity": 4,
+              "price_kgs": 10000,
+              "stock": 4,
+              "season_note": "nearby complex"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "resort_id": 3,
+          "name": "Supara Chunkurchak",
+          "kind": "partner",
+          "address": "Chunkurchak gorge",
+          "phone": "+996 554 961 414",
+          "rooms": [
+            {
+              "name": "Family room",
+              "capacity": 3,
+              "price_kgs": 12000,
+              "stock": 6,
+              "season_note": "partner lodging, typical listed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "ak-tash",
+      "name_en": "Ak-Tash (Oruu-Sai)",
+      "name_ru": "Ак-Таш (Оруу-Сай)",
+      "name_ky": "Ак-Таш (Оруу-Сай)",
+      "region_en": "Chuy",
+      "km_from_bishkek": 32,
+      "elevation_m": 2329,
+      "lifts": 2,
+      "about_en": "Oruu-Sai gorge. Chairlift ticket last listed at 600 KGS (undated site — treat as a guide).",
+      "about_ru": "Ущелье Оруу-Сай. Разовый подъём в открытых источниках 600 сом (дата тарифа не указана).",
+      "about_ky": "Оруу-Сай капчыгайы. Көтөргүч 600 сом (тарифтин датасы жок).",
+      "tariffs": [],
+      "hotels": []
+    },
+    {
+      "id": 4,
+      "slug": "zil",
+      "name_en": "ZiL",
+      "name_ru": "ЗиЛ",
+      "name_ky": "ЗиЛ",
+      "region_en": "Chuy",
+      "km_from_bishkek": 35,
+      "elevation_m": 2330,
+      "lifts": 4,
+      "about_en": "Ysyk-Ata district. Price list posted late 2025: adult 1400 weekday / 1800 weekend.",
+      "about_ru": "Ысык-Ата. Прайс конца 2025: 1400 будни / 1800 выходные.",
+      "about_ky": "Ысык-Ата. 1400 жумуш күндөрү / 1800 дем алыш.",
+      "tariffs": [],
+      "hotels": []
+    },
+    {
+      "id": 5,
+      "slug": "kashka-suu",
+      "name_en": "Kashka-Suu",
+      "name_ru": "Кашка-Суу",
+      "name_ky": "Кашка-Суу",
+      "region_en": "Chuy",
+      "km_from_bishkek": 35,
+      "elevation_m": 2270,
+      "lifts": 1,
+      "about_en": "Chairlift 10:00–16:00, night skiing 19:00–22:00. 2026/27 prices on kashka-suu.kg.",
+      "about_ru": "Кресельный подъёмник 10:00–16:00, ночное катание 19:00–22:00. Цены 2026/27 на официальном сайте.",
+      "about_ky": "Креслолуу көтөргүч 10:00–16:00, түнкү катание 19:00–22:00.",
+      "tariffs": [
+        {
+          "season": "2026/27",
+          "ticket": "adult_day",
+          "band": "weekday",
+          "price_kgs": 1500,
+          "note": "Official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "adult_day",
+          "band": "weekend",
+          "price_kgs": 1800,
+          "note": "Official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "child_day",
+          "band": "weekday",
+          "price_kgs": 1000,
+          "note": "Official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "child_day",
+          "band": "weekend",
+          "price_kgs": 1300,
+          "note": "Official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "adult_half_day",
+          "band": "weekday",
+          "price_kgs": 1200,
+          "note": "Official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "adult_half_day",
+          "band": "weekend",
+          "price_kgs": 1500,
+          "note": "Official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "child_half_day",
+          "band": "weekday",
+          "price_kgs": 800,
+          "note": "Official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "child_half_day",
+          "band": "weekend",
+          "price_kgs": 1000,
+          "note": "Official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "single_ride",
+          "band": "any",
+          "price_kgs": 500,
+          "note": "Adult single ride, official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "child_single_ride",
+          "band": "any",
+          "price_kgs": 250,
+          "note": "Child single ride, official live price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "night",
+          "band": "any",
+          "price_kgs": 1500,
+          "note": "Official live price list, checked 3 Dec 2026."
+        }
+      ],
+      "hotels": [
+        {
+          "id": 4,
+          "resort_id": 5,
+          "name": "Kashka-Suu Hotel",
+          "kind": "official",
+          "address": "Kashka-Suu base",
+          "phone": "",
+          "rooms": [
+            {
+              "name": "Double",
+              "capacity": 2,
+              "price_kgs": 4000,
+              "stock": 8,
+              "season_note": "standard, kashka-suu.kg 2026/27"
+            },
+            {
+              "name": "Triple",
+              "capacity": 3,
+              "price_kgs": 5000,
+              "stock": 4,
+              "season_note": "standard"
+            },
+            {
+              "name": "Room for 4",
+              "capacity": 4,
+              "price_kgs": 6000,
+              "stock": 3,
+              "season_note": "standard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "toguz-bulak",
+      "name_en": "Toguz-Bulak",
+      "name_ru": "Тогуз-Булак",
+      "name_ky": "Тогуз-Булак",
+      "region_en": "Chuy",
+      "km_from_bishkek": 40,
+      "elevation_m": 2230,
+      "lifts": 1,
+      "about_en": "Small Chuy base with a hotel on site. Lift tariff not published at last check.",
+      "about_ru": "Небольшая база в Чуйской области, гостиница на месте. Тариф подъёмника при последней проверке не опубликован.",
+      "about_ky": "Чүйдөгү кичине база, мейманкана бар. Көтөргүч баасы жарыяланган эмес.",
+      "tariffs": [],
+      "hotels": []
+    },
+    {
+      "id": 6,
+      "slug": "orlovka",
+      "name_en": "Orlovka",
+      "name_ru": "Орловка",
+      "name_ky": "Орловка",
+      "region_en": "Chuy",
+      "km_from_bishkek": 95,
+      "elevation_m": 1650,
+      "lifts": 4,
+      "about_en": "About 90–100 km from Bishkek. Last published adult day around 1000–1300 weekday / 1500–1700 weekend (sources differ by season).",
+      "about_ru": "Около 90–100 км от Бишкека. Последние опубликованные дневные тарифы расходятся по сезонам.",
+      "about_ky": "Бишкектен 90–100 км. Акыркы жарыяланган күндүк баалар сезон боюнча айырмаланат.",
+      "tariffs": [],
+      "hotels": []
+    },
+    {
+      "id": 7,
+      "slug": "too-ashuu",
+      "name_en": "Too-Ashuu",
+      "name_ru": "Тоо-Ашуу",
+      "name_ky": "Тоо-Ашуу",
+      "region_en": "Chuy",
+      "km_from_bishkek": 130,
+      "elevation_m": 2930,
+      "lifts": 3,
+      "about_en": "Bishkek–Osh road. Last published adult day 1500 KGS (2024/25). Often weekends only.",
+      "about_ru": "Трасса Бишкек–Ош. Последний опубликованный день 1500 сом (2024/25).",
+      "about_ky": "Бишкек–Ош жолу. Акыркы жарыяланган күн 1500 сом (2024/25).",
+      "tariffs": [],
+      "hotels": []
+    },
+    {
+      "id": 1,
+      "slug": "karakol",
+      "name_en": "Karakol Ski Base",
+      "name_ru": "Горнолыжная база Каракол",
+      "name_ky": "Каракол тоо лыжа базасы",
+      "region_en": "Issyk-Kul",
+      "km_from_bishkek": 400,
+      "elevation_m": 3040,
+      "lifts": 4,
+      "about_en": "Four chairlifts above Karakol city. Skipass is cable-car access only. Official rooms on the base; meals and rental not included. Check-in 14:00, check-out 12:00 (karakol-ski.kg).",
+      "about_ru": "Четыре кресельных подъёмника над городом Каракол. Ски-пасс — только канатная дорога. Номера на базе; питание и прокат не входят.",
+      "about_ky": "Каракол шаарынын үстүндө төрт креслолуу көтөргүч. Ски-пасс канат жолуна гана.",
+      "tariffs": [],
+      "hotels": [
+        {
+          "id": 3,
+          "resort_id": 1,
+          "name": "Green Yard Guesthouse",
+          "kind": "partner",
+          "address": "Karakol city",
+          "phone": "",
+          "rooms": [
+            {
+              "name": "Double",
+              "capacity": 2,
+              "price_kgs": 4500,
+              "stock": 4,
+              "season_note": "city partner, typical listed range"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "resort_id": 1,
+          "name": "Karakol Ski Base — Corpus 1",
+          "kind": "official",
+          "address": "Karakol ski base",
+          "phone": "",
+          "rooms": [
+            {
+              "name": "Double",
+              "capacity": 2,
+              "price_kgs": 4200,
+              "stock": 6,
+              "season_note": "regular season 2025/26"
+            },
+            {
+              "name": "Triple",
+              "capacity": 3,
+              "price_kgs": 5500,
+              "stock": 4,
+              "season_note": "regular season 2025/26"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "resort_id": 1,
+          "name": "Karakol Ski Base — Corpus 2",
+          "kind": "official",
+          "address": "Karakol ski base",
+          "phone": "",
+          "rooms": [
+            {
+              "name": "Double",
+              "capacity": 2,
+              "price_kgs": 7000,
+              "stock": 5,
+              "season_note": "regular season 2025/26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "ala-too-resort",
+      "name_en": "Ala-Too Resort (Jyrgalan)",
+      "name_ru": "Ала-Тоо Резорт (Жыргалан)",
+      "name_ky": "Ала-Тоо Резорт (Жыргалан)",
+      "region_en": "Issyk-Kul",
+      "km_from_bishkek": 460,
+      "elevation_m": 3130,
+      "lifts": 6,
+      "about_en": "New area near Jyrgalan. 2026/27 adult day pass 3000 KGS, child 1500 KGS (sold online).",
+      "about_ru": "Новая база у Жыргалана. Дневной ски-пасс 2026/27: 3000 сом, детский 1500.",
+      "about_ky": "Жыргаланга жакын жаңы база. 2026/27: чоңдор 3000 сом, балдар 1500.",
+      "tariffs": [
+        {
+          "season": "2026/27",
+          "ticket": "adult_day",
+          "band": "any",
+          "price_kgs": 2500,
+          "note": "Official online price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "adult_half_day",
+          "band": "any",
+          "price_kgs": 2000,
+          "note": "Half-day pass, official online price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "night",
+          "band": "any",
+          "price_kgs": 3000,
+          "note": "Night skiing, official online price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "child_half_day",
+          "band": "any",
+          "price_kgs": 1000,
+          "note": "Half-day pass, official online price list, checked 3 Dec 2026."
+        },
+        {
+          "season": "2026/27",
+          "ticket": "child_night",
+          "band": "any",
+          "price_kgs": 1500,
+          "note": "Night skiing, official online price list, checked 3 Dec 2026."
+        }
+      ],
+      "hotels": []
+    }
+  ]
+}
